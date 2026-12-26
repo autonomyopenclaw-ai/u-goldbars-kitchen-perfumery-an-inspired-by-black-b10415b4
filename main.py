@@ -12,18 +12,19 @@ import os
 
 def build_recipe() -> str:
     return (
-        "Black Opium Inspired DIY Perfume (~30 ml)\n"
-        "Ingredients: black coffee absolute 10 g, vanilla bean extract 6 g, "
-        "jasmine absolute 2 g, orange blossom water 2 g, pear essence 2 g, "
-        "pink pepper tincture 1 g, patchouli oil 1 g, cedarwood oil 1 g, "
-        "perfumer's alcohol 5 g.\n"
-        "Steps: Combine coffee and vanilla first; let rest 30 min. Add jasmine, "
-        "orange blossom and pear; stir. Blend in pink pepper, patchouli and "
-        "cedar; top with alcohol. Shake well.\n"
-        "Macerate 4 weeks in a dark bottle, shaking every few days; cure 1 "
-        "more week before use.\n"
-        "Patch test: dab a drop on inner wrist, wait 24 h; wash off if any "
-        "redness or irritation appears. Keep away from eyes and flame."
+        "Inspired-by Black Opium Eau de Parfum (~30 ml)\n"
+        "Dark gourmand: bitter black coffee against sweet vanilla.\n"
+        "Ingredients: dark-roast coffee CO2 3 g, vanilla oleoresin 2 g, "
+        "jasmine absolute 0.5 g, orange blossom absolute 0.5 g, pear ester "
+        "0.5 g, pink pepper tincture 0.4 g, patchouli oil 0.6 g, cedarwood "
+        "oil 0.5 g, perfumer's alcohol (96%) 22 g.\n"
+        "Steps: 1. Dilute coffee CO2 and vanilla in alcohol; stir 60 s. "
+        "2. Add jasmine, orange blossom, pear. 3. Add pink pepper, patchouli, "
+        "cedar last, one at a time. 4. Seal and label.\n"
+        "Maceration: 4 weeks in a cool dark place, swirl daily the first week, "
+        "then weekly; filter through coffee filter; cure 1 week more.\n"
+        "Patch test: 1 drop on inner forearm, 48 h; skip if irritated. Not for "
+        "broken skin, eyes; flammable."
     )
 
 
